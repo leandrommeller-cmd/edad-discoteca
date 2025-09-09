@@ -1,0 +1,45 @@
+---------
+PROBLEMA:
+---------
+
+El usuario quiere saber si el cliente, dada su edad, puede ingresar a la discoteca.
+
+
+
+----------
+ALGORITMO:
+----------
+
+1. Solicitar la edad del cliente.
+2. Comparar la edad del cliente con la edad mínima para poder ingresar (18 años).
+3. Mostrar si el cliente puede ingresar a la discoteca.
+
+
+
+-------------
+PSEUDOCÓDIGO:
+-------------
+
+Inicio
+
+    # PASO 1. Ingresar la edad del cliente.
+    Mostrar "Por favor, ingrese la edad del cliente: "
+    Asignar valor ingresado a variable -edad-
+
+    # PASO 2. Comparar la edad del cliente con la edad mínima para poder ingresar (18 años).
+    Si -edad- >= 18
+        entonces
+            asignar valor VERDADERO a variable -permitido-
+        sino
+            asignar valor FALSO a variable -permitido-
+    Fin Si
+
+    # PASO 3. Mostrar si el cliente puede ingresar a la discoteca.
+    Si -permitido- es VERDADERO
+        entonces
+            mostrar "El cliente puede ingresar a la discoteca."
+        sino
+            mostrar "Lo sentimos, pero el cliente no puede ingresar."
+    Fin Si
+
+Fin
